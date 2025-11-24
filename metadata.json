@@ -1,0 +1,5 @@
+{
+  "name": "BananaGen AI",
+  "description": "Создавайте высококачественные, согласованные изображения с помощью API Nano Banana. Поддержка генерации Text-to-Image и Image-to-Image.",
+  "requestFramePermissions": []
+}
